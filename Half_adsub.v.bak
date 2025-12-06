@@ -1,0 +1,14 @@
+module Half_adsub (
+    input  wire a, b, x, y,    // Inputs
+    output wire sum,      // Sum output
+    output wire carry 
+    output wire diff, borrow    // Carry output
+);
+
+    // Logic equations
+    assign sum   = a ^ b;   // XOR for sum
+    assign carry = a & b;   // AND for carry
+    assign diff   = x ^ y;     // XOR for difference
+    assign borrow = ~x & y; 
+
+endmodule
